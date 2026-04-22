@@ -24,7 +24,7 @@
 </a>
 
 <a href="https://www.linkedin.com/in/yusnar-setiyadi-82b079252/">
-  <img align="left" alt="YusnarS LinkedIN" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/480px-LinkedIn_logo_initials.png" />
+  <img align="left" alt="YusnarS LinkedIN" width="22px" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/in-logo/fg/brand-inlogo-download-fg-dsk-v01.png/jcr:content/renditions/brand-inlogo-download-fg-dsk-v01-2x.png" />
 </a>
 
 <a href="https://t.me/yusnarstyd">
@@ -55,7 +55,7 @@ About business? Collaborate with me on future projects. [Go to GitLab](https://g
 
 <a href="https://go.dev/" target="_blank" rel="noreferrer"><img src="https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Aqua.svg" height="30" alt="go" /></a>
 <a href="https://www.java.com/en/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/de/e/e1/Java-Logo.svg" height="30" alt="java" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/1067px-PHP-logo.svg.png?20180502235434" height="25" alt="php" /></a>
+<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://www.php.net//images/logos/new-php-logo.svg" height="25" alt="php" /></a>
 <a href="https://nodejs.org/en" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" height="25" alt="js" /></a>
 <a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" height="25" alt="dart" /></a>
 <a href="https://en.wikipedia.org/wiki/SQL" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png?20210130181641" height="25" alt="sql" /></a>
