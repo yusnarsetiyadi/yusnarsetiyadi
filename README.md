@@ -24,7 +24,7 @@
 </a>
 
 <a href="https://www.linkedin.com/in/yusnar-setiyadi-82b079252/">
-  <img align="left" alt="YusnarS LinkedIN" width="22px" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/in-logo/fg/brand-inlogo-download-fg-dsk-v01.png/jcr:content/renditions/brand-inlogo-download-fg-dsk-v01-2x.png" />
+  <img align="left" alt="YusnarS LinkedIN" width="22px" src="https://static.vecteezy.com/system/resources/thumbnails/016/716/470/small_2x/linkedin-icon-free-png.png" />
 </a>
 
 <a href="https://t.me/yusnarstyd">
